@@ -2,7 +2,7 @@
 
 **Status: planning.** The first release is designed around a repository review workflow in Codex CLI and VS Code on Windows. The integration and pilot have yet to be implemented.
 
-Context Engine is a proposed local companion for reviewing work performed with coding agents. It retrieves task-relevant source with exact references, records the requested outcome and allowed scope, and helps a developer connect actual changes and verification evidence to each requirement.
+Context Engine is a planned vendor-neutral runtime for AI coding work. It will work alongside existing coding agents and support standalone operation. Its full scope includes repository context, model routing, bounded delegation, objective and drift controls, independent verification, recovery, and evidence visible in a shared IDE, desktop, web or CLI workflow. The first release tests a single repository-to-evidence workflow. [Full product and engineering plan](PRODUCT-PLAN.md)
 
 ## First release
 
@@ -42,7 +42,7 @@ Compare lexical retrieval with symbol-assisted retrieval under the same context 
 3. Compare changes against scope and produce a criterion report with evidence provenance.
 4. Package the VS Code extension, test graphical onboarding and document the pilot.
 
-Later milestones cover local open-weight model delegation, capability-based routing, controlled writes and recovery, standalone workflows, and further adapters. Governed execution depends on a validated isolation boundary. The first release focuses on read-only observation and assistance.
+The full roadmap includes real local open-weight work, model and provider interoperability, capability-based routing, controlled execution and recovery, standalone operation, and wider integrations. The product plan defines the required subsystems, supported-mode boundaries, demonstrations and evidence gates. [Full roadmap](PRODUCT-PLAN.md#delivery-stages)
 
 ## References
 
