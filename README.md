@@ -6,6 +6,8 @@ Context Engine is a planned vendor-neutral runtime for AI coding work. It will w
 
 ## First release
 
+[Walk through the first review](REVIEW-PILOT.md) to see the proposed scorer task, the evidence behind each decision and how to test a missing event or an outdated test result.
+
 | Area | Planned deliverable |
 | --- | --- |
 | Repository context | Index a selected TypeScript repository with lexical search and symbol lookup. Return paths, ranges and snapshot identity. Identify stale or unavailable references. |
